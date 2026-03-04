@@ -1,0 +1,10 @@
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\bin\Debug\Kalkilatir.exe.config
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\bin\Debug\Kalkilatir.exe
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\bin\Debug\Kalkilatir.pdb
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.csproj.AssemblyReference.cache
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.Form1.resources
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.Properties.Resources.resources
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.csproj.GenerateResource.cache
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.csproj.CoreCompileInputs.cache
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.exe
+C:\Users\silvi\Documents\Kuliah\Semester 4\KLP\PrakKLP\Week_2\Kalkilatir\Kalkilatir\obj\Debug\Kalkilatir.pdb
